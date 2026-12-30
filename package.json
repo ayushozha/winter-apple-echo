@@ -1,0 +1,17 @@
+{
+  "name": "winter-apple-echo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Wake a sleepy orchard with a ripple of light. Each apple changes the two beside it.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/apple-echo/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/apple-echo/rules.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py apple-echo"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
